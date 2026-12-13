@@ -1,0 +1,5 @@
+[
+  { "file": "tanpura_b.wav",  "label": "B",  "pitchClass": 11, "rootMidi": 35 },
+  { "file": "tanpura_eb.wav", "label": "Eb", "pitchClass": 3,  "rootMidi": 39 },
+  { "file": "tanpura_g.wav",  "label": "G",  "pitchClass": 7,  "rootMidi": 43 }
+]
